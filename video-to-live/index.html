@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Movely — Video to Live Photo</title>
-<meta name="description" content="Turn a short video into a Live Photo. On-device, no ads, no subscription. Pay once.">
+<title>Turn a Video into a Live Photo on iPhone | Movely</title>
+<meta name="description" content="Turn up to three seconds of video into a Live Photo on iPhone. Preview the motion for free. Pay once to save to Photos or share the still image.">
 <meta name="theme-color" content="#06B6D4">
-<meta property="og:title" content="Movely — Video to Live Photo">
-<meta property="og:description" content="Turn a short video into a Live Photo. On-device, no ads, no subscription. Pay once.">
+<meta property="og:title" content="Turn a Video into a Live Photo on iPhone | Movely">
+<meta property="og:description" content="Turn up to three seconds of video into a Live Photo on iPhone. Preview the motion for free. Pay once to save to Photos or share the still image.">
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icon.png">
 <link rel="canonical" href="https://jmarrr.github.io/video-to-live/">
@@ -13,10 +13,10 @@
 <meta property="og:image" content="https://jmarrr.github.io/video-to-live/img/icon.png">
 <meta property="og:image:alt" content="Movely app icon">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Movely — Video to Live Photo">
-<meta name="twitter:description" content="Turn a short video into a Live Photo. On-device, no ads, no subscription. Pay once.">
+<meta name="twitter:title" content="Turn a Video into a Live Photo on iPhone | Movely">
+<meta name="twitter:description" content="Turn up to three seconds of video into a Live Photo on iPhone. Preview the motion for free. Pay once to save to Photos or share the still image.">
 <meta name="twitter:image" content="https://jmarrr.github.io/video-to-live/img/icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Movely","description":"Turn a short video into a Live Photo. On-device, no ads, no subscription. Pay once.","url":"https://jmarrr.github.io/video-to-live/","image":"https://jmarrr.github.io/video-to-live/img/icon.png","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS","offers":{"@type":"Offer","name":"Free app download","price":"0.00","priceCurrency":"USD","description":"Preview your Live Photo for free. Pay once to save Live Photos and convert videos in batches."}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Movely","description":"Turn up to three seconds of video into a Live Photo on iPhone. Preview the motion for free. Pay once to save to Photos or share the still image.","url":"https://jmarrr.github.io/video-to-live/","image":"https://jmarrr.github.io/video-to-live/img/icon.png","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS","offers":{"@type":"Offer","name":"Free app download","price":"0.00","priceCurrency":"USD","description":"Try the preview for free. One purchase unlocks saving to Photos, sharing still images and converting batches of up to 50 videos from Photos."}}</script>
 <style>
 :root{--accent:#06B6D4;--dark:#0E7490;--soft:#CFFAFE;--g2:#22D3EE;--ink:#0b1524;--muted:#5b6573;--line:#e7ebf0;--bg:#fff;--bg-alt:#f6f9fc;--radius:18px;--shadow:0 18px 50px rgba(16,42,90,.12)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -31,7 +31,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:74px 22px 64px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--soft);color:var(--dark);font-weight:600;font-size:.82rem;padding:6px 13px;border-radius:980px;border:1px solid var(--line);margin-bottom:18px}
 h1{font-size:3.05rem;line-height:1.06;letter-spacing:-.02em;margin:.1em 0 .35em;font-weight:800}
-h1 .grad{background:linear-gradient(120deg,var(--accent),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .grad{color:#006278}
 .lede{font-size:1.18rem;color:var(--muted);max-width:30em;margin:0 0 28px}
 .cta-row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .appstore{display:inline-flex;align-items:center;gap:11px;background:#000;color:#fff;padding:13px 22px;border-radius:14px;font-weight:600;flex-direction:row-reverse}
@@ -66,45 +66,46 @@ summary::-webkit-details-marker{display:none}summary::after{content:"+";font-siz
 .band .appstore{background:#fff;color:#000}.band .appstore svg{fill:#000}
 footer{background:#0b1524;color:#aeb8c6;padding:48px 0 40px;font-size:.92rem}footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
 footer a{color:#dfe6ef}.links{display:flex;gap:22px;flex-wrap:wrap}
-@media(max-width:840px){.hero .wrap{grid-template-columns:1fr;text-align:center}.lede,.cta-row,.eyebrow{margin-inline:auto}.cta-row{justify-content:center}.phone-stage{order:-1}h1{font-size:2.5rem}.grid,.steps{grid-template-columns:1fr}}
+@media(max-width:840px){.hero .wrap{grid-template-columns:1fr;text-align:center}.lede,.cta-row,.eyebrow{margin-inline:auto}.cta-row{justify-content:center}.hero .wrap{padding-top:38px}.phone-stage{max-width:100%}.phone{max-width:100%}h1{font-size:2.5rem}.grid,.steps{grid-template-columns:1fr}}
 </style></head><body>
 <nav><div class="wrap"><a class="brand" href="#top"><img src="img/icon.png" alt="Movely">Movely</a>
 <a class="nav-cta" href="https://apps.apple.com/app/video-to-live/id6791045263"><svg viewBox="0 0 384 512"><path d="M318 268c-1-58 47-86 49-87-27-39-68-44-83-45-35-4-69 21-87 21s-45-20-74-20c-38 1-73 22-93 56-40 69-10 171 28 227 19 27 41 58 71 57 29-1 40-19 74-19s44 19 74 18c31 0 50-28 68-55 22-31 31-61 31-63-1-1-60-23-61-90z"/><path d="M262 84c16-19 27-46 24-73-23 1-51 16-67 35-15 17-28 44-25 70 26 2 52-13 68-32z"/></svg><span>App Store</span></a></div></nav>
 <header id="top" class="hero"><div class="wrap"><div>
 <span class="eyebrow">No ads · No subscription · On-device</span>
-<h1>Video becomes<br><span class="grad">a Live Photo.</span></h1>
-<p class="lede">Pick a 3-second window and save a real Live Photo to your library — motion included, offline.</p>
+<h1>Turn a video into<br><span class="grad">a Live Photo</span></h1>
+<p class="lede">Pick the first, middle or last three seconds of a video. Preview the motion for free, then pay once to save Live Photos to your library.</p>
 <div class="cta-row"><a class="appstore" href="https://apps.apple.com/app/video-to-live/id6791045263"><span><small>Download on the</small><b>App Store</b></span><svg viewBox="0 0 384 512"><path d="M318 268c-1-58 47-86 49-87-27-39-68-44-83-45-35-4-69 21-87 21s-45-20-74-20c-38 1-73 22-93 56-40 69-10 171 28 227 19 27 41 58 71 57 29-1 40-19 74-19s44 19 74 18c31 0 50-28 68-55 22-31 31-61 31-63-1-1-60-23-61-90z"/><path d="M262 84c16-19 27-46 24-73-23 1-51 16-67 35-15 17-28 44-25 70 26 2 52-13 68-32z"/></svg></a><span class="price-pill"><b>Free</b> to download · One-time unlock</span></div>
-</div><div class="phone-stage"><div class="phone"><img src="img/home.png" alt="Movely screenshot"></div></div></div></header>
+</div><div class="phone-stage"><div class="phone"><img src="img/home.png" alt="Movely shows a saved Live Photo and a separate Share Still Photo button"></div></div></div></header>
 <div class="trust"><div class="wrap">
 <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Video to Live</span>
 <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Photos never uploaded</span>
 <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>No ads, no subscription</span>
 <span><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Pay once</span>
 </div></div>
-<section><div class="wrap"><div class="sec-head"><h2>Everything you need, nothing you don't</h2><p>One job, done well — and done privately.</p></div>
+<section><div class="wrap"><div class="sec-head"><h2>Keep the moment you want</h2><p>A smile at the end of a clip can become a Live Photo in your library.</p></div>
 <div class="grid">
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg></div><h3>3-second window</h3><p>First, middle, or last of the clip.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12z"/></svg></div><h3>Real Live Photo</h3><p>Paired still + motion in Photos.</p></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div><h3>On-device only</h3><p>Nothing uploads.</p></div>
 </div></div></section>
-<section style="background:var(--bg-alt)"><div class="wrap"><div class="sec-head"><h2>Three taps</h2><p>No tutorial, no account, no setup.</p></div>
+<section style="background:var(--bg-alt)"><div class="wrap"><div class="sec-head"><h2>From a clip to your library</h2><p>Preview the result before you decide to buy.</p></div>
 <div class="steps">
 <div class="step"><h3>Pick a video</h3><p>From your library or Files.</p></div>
-<div class="step"><h3>Choose the window</h3><p>Adjust only what matters.</p></div>
-<div class="step"><h3>Save Live Photo</h3><p>Save to Photos or share.</p></div>
+<div class="step"><h3>Choose the window</h3><p>For a nine-second video, choose the first, middle or last three seconds. A shorter clip of up to three seconds fits in full.</p></div>
+<div class="step"><h3>Save the motion</h3><p>Use Save to Photos for the Live Photo. Share Still Photo opens the share sheet for a single image.</p></div>
 </div></div></section>
 <section><div class="wrap pricing"><div class="pricecard"><span class="once">One-time purchase</span>
 <div class="amt">$4.99<span> once</span></div>
-<p style="color:var(--muted);margin:.3em 0 0">Preview your Live Photo for free. Pay once to save Live Photos and convert videos in batches.</p>
+<p style="color:var(--muted);margin:.3em 0 0">Try the preview for free. One purchase unlocks saving to Photos, sharing still images and converting batches of up to 50 videos from Photos.</p>
 <ul class="plist">
 <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Unlimited use after unlock</li>
 <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Everything on-device &amp; private</li>
 <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>No ads and no subscription, ever</li>
-<li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Every future update included</li>
+<li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Restore your purchase in Settings</li>
 </ul><a class="appstore" href="https://apps.apple.com/app/video-to-live/id6791045263"><span><small>Download on the</small><b>App Store</b></span><svg viewBox="0 0 384 512"><path d="M318 268c-1-58 47-86 49-87-27-39-68-44-83-45-35-4-69 21-87 21s-45-20-74-20c-38 1-73 22-93 56-40 69-10 171 28 227 19 27 41 58 71 57 29-1 40-19 74-19s44 19 74 18c31 0 50-28 68-55 22-31 31-61 31-63-1-1-60-23-61-90z"/><path d="M262 84c16-19 27-46 24-73-23 1-51 16-67 35-15 17-28 44-25 70 26 2 52-13 68-32z"/></svg></a></div></div></section>
 <section style="background:var(--bg-alt)"><div class="wrap"><div class="sec-head"><h2>Questions, answered</h2></div><div class="faq">
-<details open><summary>What does it do?</summary><p>Pick a 3-second window and save a real Live Photo to your library — motion included, offline.</p></details>
+<details open><summary>Why did I get a still image?</summary><p>Share Still Photo sends one image. Choose Save to Photos to keep both the image and the motion, then press and hold the Live Photo in your library.</p></details>
+<details><summary>Can I keep a moment somewhere else in the video?</summary><p>Trim a copy of the video in Photos first, then open that shorter copy in Movely.</p></details>
 <details><summary>Are my files uploaded?</summary><p>Never. Processing stays on your iPhone — no servers, no accounts.</p></details>
 <details><summary>Is it a subscription?</summary><p>No. One payment unlocks unlimited use forever. No ads.</p></details>
 </div></div></section>
