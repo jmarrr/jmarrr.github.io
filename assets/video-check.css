@@ -1,0 +1,39 @@
+.video-check[hidden], .video-check [hidden] { display: none !important }
+.video-check {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+  padding: clamp(1.2rem, 3.8vw, 2.1rem);
+  color: #142137;
+  background: #f3f7fc;
+  border: 1px solid #d5deee;
+  border-radius: 1.5rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.video-check h2 { font-size: clamp(1.3rem, 3vw, 1.66rem); line-height: 1.18; letter-spacing: -.03em; margin: 0 }
+.video-check p { max-width: 58ch; margin: .5rem 0 0; color: #41546a; line-height: 1.5; font-size: 1rem }
+.video-check label {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: .65rem 1.15rem;
+  min-height: 48px;
+  border-radius: .85rem;
+  background: white;
+  border: 1px solid #53749d;
+  font-weight: 650;
+  color: #143f79;
+  cursor: pointer;
+}
+.video-check label:hover { background: #e4edff }
+.video-check label:focus-within { outline: 3px solid #164eb2; outline-offset: 3px }
+.video-check input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer }
+.video-check [role=status] { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px solid #c7d5eb }
+.video-check strong { font-size: 1.15rem }
+.video-check a { display: inline-flex; align-items: center; min-height: 44px; color: #144e9c; font-weight: 650; text-decoration: underline; text-underline-offset: .2em }
+#download { scroll-margin-top: 6rem }
+@media(max-width: 640px) { .video-check { grid-template-columns: minmax(0, 1fr) } }

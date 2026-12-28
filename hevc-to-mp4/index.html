@@ -21,6 +21,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Hevcly","description":"Convert H.265 video to an H.264 MP4 on your iPhone for a player, editor or upload form that rejects HEVC. Convert three videos for free.","url":"https://jmarrr.github.io/hevc-to-mp4/","image":"https://jmarrr.github.io/hevc-to-mp4/img/icon.png","applicationCategory":"UtilitiesApplication","operatingSystem":"iOS","offers":{"@type":"Offer","name":"Free app download","price":"0.00","priceCurrency":"USD","description":"Convert three videos for free. Pay once for unlimited conversions and batches of up to 50 videos."}}</script>
   <link rel="stylesheet" href="../assets/product.css">
   <style>:root { --accent: #154db0; --tint: #e0ecff }</style>
+  <link rel="stylesheet" href="../assets/video-check.css">
+  <script defer src="../assets/video-check.js"></script>
 </head>
 <body>
   <nav aria-label="Download"><div class="wrap">
@@ -48,6 +50,20 @@
         </figure>
       </div>
     </header>
+  <div class="wrap">
+    <aside class="video-check" data-video-check="hevc-to-mp4" aria-labelledby="check-title" hidden>
+      <div>
+        <h2 id="check-title">Does your video need converting?</h2>
+        <p>Choose the original MOV or MP4 from Files to check for HEVC or H.264. Your browser reads the format locally. Nothing is uploaded.</p>
+      </div>
+      <label>Check a video<input type="file" accept=".mov,.mp4,video/mp4,video/quicktime"></label>
+      <div role="status" aria-atomic="true" hidden>
+        <strong></strong>
+        <p data-advice></p>
+        <a hidden></a>
+      </div>
+    </aside>
+  </div>
     <section class="how"><div class="wrap">
       <h2>How to use Hevcly</h2>
       <ol role="list">
@@ -69,7 +85,7 @@
         <a href="../compress-video/"><img src="../compress-video/img/icon.png" loading="lazy" width="44" height="44" alt="">Make a video file smaller</a>
       </aside>
     </div>
-    <div class="wrap"><div class="bar">
+    <div class="wrap"><div class="bar" id="download">
       <p><strong>Convert three videos for free.</strong><br>The app shows the one-time price in your local currency. No ads or subscription.</p>
       <a class="cta" href="https://apps.apple.com/app/hevc-to-mp4/id6791896861">Download on the App Store</a>
     </div></div>
