@@ -276,7 +276,6 @@ https://jmarrr.github.io/zh/pd-measure/
 https://jmarrr.github.io/zh/pdf-crop/
 https://jmarrr.github.io/zh/pdf-page-numbers/
 https://jmarrr.github.io/zh/pdf-to-jpg/
-https://jmarrr.github.io/zh/pdf-translate/
 https://jmarrr.github.io/zh/pdf-watermark/
 https://jmarrr.github.io/zh/perler-bead/
 https://jmarrr.github.io/zh/photo-compare/
